@@ -1,0 +1,437 @@
+{
+  "client": "Mary Fealkoff",
+  "sections": [
+    {
+      "id": "navigation-bar",
+      "name": "Navigation Bar",
+      "status": "include",
+      "order": 1,
+      "content": {
+        "logoText": "Mary Fealkoff",
+        "navLinks": [
+          "Listings",
+          "About",
+          "Communities",
+          "Services",
+          "On TV",
+          "Testimonials",
+          "Contact"
+        ],
+        "burgerMenuLinks": [
+          "Listings",
+          "About Mary",
+          "Communities",
+          "Services",
+          "On TV",
+          "Testimonials",
+          "Contact",
+          "Newsletter"
+        ]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Hero",
+      "status": "include",
+      "order": 2,
+      "content": {
+        "headline": "Austin's Luxury Market, Handled With Precision",
+        "subheadline": "Top 1% Nationwide. 38 Years of Results. Berkshire Hathaway HomeServices Texas Realty.",
+        "cta": "View Active Listings"
+      }
+    },
+    {
+      "id": "listings",
+      "name": "Listings",
+      "status": "include",
+      "order": 3,
+      "content": {
+        "heading": "Current Listings",
+        "subheading": "Austin's most sought-after properties, curated for discerning buyers.",
+        "cta": "View All Listings",
+        "categoryLabels": [
+          "Active Listings",
+          "Recently Sold",
+          "Open Houses"
+        ]
+      }
+    },
+    {
+      "id": "about-founder-spotlight",
+      "name": "About / Founder Spotlight",
+      "status": "include",
+      "order": 4,
+      "content": {
+        "introLine": "Consistently Ranked Top 1% of Berkshire Hathaway Agents Nationwide",
+        "heading": "Mary Fealkoff",
+        "body": "Mary Fealkoff has been one of Austin's most trusted real estate professionals since 1987 — a career spanning four decades and two major markets. Licensed first in California, she built a loyal client base across the greater Los Angeles area before relocating to Austin, where she has established herself as one of the city's premier luxury agents. She holds multiple Chairman's Circle Awards, including the Chairman's Circle Diamond — Berkshire Hathaway HomeServices' highest sales honor. Known for her direct approach, honest counsel, and command of market trends, Mary works with buyers, sellers, and investors across Austin's most desirable neighborhoods. She pairs proven negotiation strategy with today's most effective marketing tools to deliver results her clients can count on.",
+        "cta": "Read Mary's Full Story",
+        "accoladesBannerItems": [
+          "Chairman's Circle Diamond Award",
+          "Top 1% Nationwide — Berkshire Hathaway HomeServices",
+          "38+ Years of Market Experience",
+          "As Seen on The American Dream TV",
+          "UCLA Alumni"
+        ]
+      }
+    },
+    {
+      "id": "stats-why-choose-us",
+      "name": "Stats / Why Choose Us",
+      "status": "include",
+      "order": 5,
+      "needsInput": true,
+      "content": {
+        "heading": "A Track Record That Speaks for Itself",
+        "subheading": "Four decades of expertise. One market at a time.",
+        "body": "Since 1987, Mary Fealkoff has built a reputation on straight talk, strategic marketing, and results. Her clients return — and they refer — because the process is handled with care from first conversation to closing.",
+        "stats": [
+          { "value": "38+", "label": "Years in Real Estate" },
+          { "value": "Top 1%", "label": "Nationwide Berkshire Hathaway Ranking" },
+          { "value": "Multiple", "label": "Chairman's Circle Diamond Awards" },
+          { "value": "2", "label": "Major Markets: Austin & Los Angeles" },
+          { "value": "[Client to provide]", "label": "Career Sales Volume" },
+          { "value": "[Client to provide]", "label": "Transactions Closed" }
+        ],
+        "cta": "Explore Active Listings"
+      }
+    },
+    {
+      "id": "communities-areas-served",
+      "name": "Communities / Areas Served",
+      "status": "include",
+      "order": 6,
+      "content": {
+        "heading": "The Neighborhoods That Define Austin",
+        "subheading": "Deep local knowledge across the city's most coveted addresses.",
+        "areaCards": [
+          {
+            "name": "Travis Heights",
+            "description": "One of Austin's most character-rich neighborhoods, known for its tree-lined streets, proximity to South Congress, and a tight-knit community feel that attracts buyers who want walkability without sacrificing privacy."
+          },
+          {
+            "name": "Clarksville",
+            "description": "A historic enclave just west of downtown, with bungalows, boutiques, and one of Austin's most enduring senses of place. Long sought-after, consistently competitive."
+          },
+          {
+            "name": "Westlake",
+            "description": "The gold standard for Austin luxury. Premier schools, sprawling estates, and Hill Country views draw high-net-worth buyers and families seeking space without compromise."
+          },
+          {
+            "name": "Lost Creek",
+            "description": "A quiet, wooded pocket community in the Westlake area offering privacy, large lots, and access to top-rated schools — ideal for buyers prioritizing space and seclusion."
+          },
+          {
+            "name": "Tarrytown",
+            "description": "Established and elegant. One of Austin's oldest affluent neighborhoods, with grand homes, mature trees, and a prime position between downtown and Lake Austin."
+          },
+          {
+            "name": "Zilker",
+            "description": "Adjacent to Zilker Park and Barton Springs, this neighborhood attracts buyers who want walkability, community, and easy access to everything Austin does best."
+          },
+          {
+            "name": "Bee Cave",
+            "description": "A fast-growing enclave west of Austin offering luxury homes, Hill Country settings, and a lifestyle anchored by the Hill Country Galleria and Lake Travis proximity."
+          },
+          {
+            "name": "Downtown Austin",
+            "description": "Urban luxury for buyers who want to be in the center of it all — high-rise living, walkable dining and culture, and a market that rewards precision timing."
+          }
+        ]
+      }
+    },
+    {
+      "id": "navigation-cta-offers-services",
+      "name": "Navigation / CTA — Offers & Services",
+      "status": "include",
+      "order": 7,
+      "content": {
+        "heading": "How Mary Can Help",
+        "descriptor": "Whether you're buying, selling, or relocating — every transaction gets Mary's full attention.",
+        "linkItems": [
+          "Buy a Home in Austin",
+          "Sell Your Property",
+          "Luxury Home Search",
+          "Relocation to Austin",
+          "Investment Properties",
+          "Request a Home Valuation",
+          "View Active Listings",
+          "Schedule a Consultation"
+        ]
+      }
+    },
+    {
+      "id": "guides",
+      "name": "Guides",
+      "status": "example",
+      "order": 8,
+      "content": {
+        "heading": "(Example Section) Your Austin Real Estate Playbook",
+        "exampleNote": "This is an example of what this section could look like on your site.",
+        "linkItems": [
+          "First-Time Buyer's Guide to Austin",
+          "Seller's Roadmap: From Listing to Close",
+          "Neighborhood Guide to Westlake",
+          "Neighborhood Guide to Travis Heights",
+          "Relocating to Austin: What You Need to Know",
+          "Luxury Home Buying in Austin"
+        ]
+      }
+    },
+    {
+      "id": "press-media",
+      "name": "Press / Media",
+      "status": "include",
+      "order": 9,
+      "content": {
+        "heading": "As Seen On",
+        "mediaCards": [
+          {
+            "publication": "The American Dream TV",
+            "description": "Featured host on the Emmy-nominated national real estate and lifestyle series, spotlighting Austin communities, culture, and the people shaping its market."
+          },
+          {
+            "publication": "The American Dream TV — Episode 25202",
+            "description": "Mary co-hosted a Texas edition exploring local neighborhoods, lifestyle, and real estate opportunity across the Austin metro."
+          },
+          {
+            "publication": "The American Dream TV — Episode 26286",
+            "description": "Returned as a featured host to share market expertise and local insight with a national audience of home buyers and sellers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "featured-videos",
+      "name": "Featured Videos",
+      "status": "include",
+      "order": 10,
+      "content": {
+        "heading": "Mary on The American Dream TV",
+        "body": "Mary is a featured host on The American Dream TV — an Emmy-nominated national series showcasing top-producing real estate professionals as the authentic voice of their markets. Watch her episodes to see Austin's neighborhoods, lifestyle, and market through the eyes of one of its most experienced agents.",
+        "cta": "Watch the Episodes"
+      }
+    },
+    {
+      "id": "app-spotlight",
+      "name": "App Spotlight",
+      "status": "example",
+      "order": 11,
+      "content": {
+        "heading": "(Example Section) Ahead of the Market",
+        "exampleNote": "This is an example of what this section could look like on your site.",
+        "body": "Search active listings, schedule private showings, and get instant price-drop alerts — all from your phone. The Austin Home Finder app connects you directly to live MLS data with neighborhood insights and real-time market updates you won't find on the big portals.",
+        "cta": "Download on the App Store"
+      }
+    },
+    {
+      "id": "magazine-spotlight",
+      "name": "Magazine Spotlight",
+      "status": "example",
+      "order": 12,
+      "content": {
+        "heading": "(Example Section) The Austin Edit",
+        "exampleNote": "This is an example of what this section could look like on your site.",
+        "body": "A curated quarterly look at the luxury market, the lifestyle, and the homes defining Austin's most coveted addresses. Each issue features exclusive property previews, design trends, and conversations with the people shaping the neighborhoods we serve.",
+        "cta": "Read the Latest Issue"
+      }
+    },
+    {
+      "id": "custom-services",
+      "name": "Custom Services",
+      "status": "example",
+      "order": 13,
+      "content": {
+        "heading": "(Example Section) Relocation Concierge",
+        "exampleNote": "This is an example of what this section could look like on your site.",
+        "body": "Moving to Austin is more than finding the right home. A full relocation concierge handles everything from neighborhood matching and school research to connecting you with trusted contractors, movers, and service providers — so you arrive settled, not scrambling.",
+        "cta": "Start Your Relocation"
+      }
+    },
+    {
+      "id": "testimonials",
+      "name": "Testimonials",
+      "status": "include",
+      "order": 14,
+      "content": {
+        "heading": "What Clients Say",
+        "testimonials": [
+          {
+            "name": "[Client name withheld]",
+            "role": "Home Buyer, Austin TX",
+            "quote": "Our experience working with Mary Fealkoff to secure our dream home was exceptional. From day one, Mary's deep understanding of the market and unwavering dedication stood out. She took the time to grasp our preferences and needs, guiding us through a variety of properties with patience and expertise. Her negotiation skills proved invaluable — and her personal touch made the whole process enjoyable."
+          },
+          {
+            "name": "[Client name withheld]",
+            "role": "Out-of-State Home Seller",
+            "quote": "Living out of state while selling our home could have been a challenge, but Mary went above and beyond to ensure everything was flawless. She managed the estate sale, coordinated meetings with contractors, and ultimately secured top dollar for our house. Mary's dedication and expertise truly made this process seamless."
+          },
+          {
+            "name": "[Client name withheld]",
+            "role": "Home Seller, Austin TX",
+            "quote": "When we decided to sell our home, we knew Mary needed to be our first call. Her expertise in marketing is unsurpassed. She went through our home and gave us the tips needed to get top dollar — from staging to photography to impressive marketing on social media. Mary truly cares about her clients."
+          },
+          {
+            "name": "[Client name withheld]",
+            "role": "Home Buyer, Austin TX",
+            "quote": "Working with Mary had a materially positive impact on our home search process. She helped us save money, get into a house more quickly, and made the process far more comfortable. My wife and I were surprised at how rapidly Mary was able to understand our taste profiles — and match them to homes that would actually work for us."
+          }
+        ],
+        "cta": "Read More Reviews"
+      }
+    },
+    {
+      "id": "blog",
+      "name": "Blog",
+      "status": "example",
+      "order": 15,
+      "content": {
+        "heading": "(Example Section) Market Insights",
+        "exampleNote": "This is an example of what this section could look like on your site.",
+        "subheading": "Austin market trends, neighborhood deep-dives, and buying and selling strategy — straight from the source.",
+        "cta": "Visit the Blog"
+      }
+    },
+    {
+      "id": "philanthropy",
+      "name": "Philanthropy",
+      "status": "example",
+      "order": 16,
+      "content": {
+        "heading": "(Example Section) Giving Back to Austin",
+        "exampleNote": "This is an example of what this section could look like on your site.",
+        "body": "A home is more than a transaction — it's a foundation. Each year, a portion of every closed sale supports the Central Texas Housing Fund, providing down-payment assistance to first-generation Austin homebuyers. Since 2020, the program has helped more than 35 families step into homeownership for the first time.",
+        "cta": "Learn About Our Impact"
+      }
+    },
+    {
+      "id": "social-media",
+      "name": "Social Media",
+      "status": "example",
+      "order": 17,
+      "content": {
+        "heading": "(Example Section) Follow the Journey",
+        "exampleNote": "This is an example of what this section could look like on your site.",
+        "platforms": [
+          { "platform": "Instagram", "handle": "@maryfealkoffatx", "followers": "630 followers" },
+          { "platform": "Facebook", "handle": "Mary Fealkoff ATX", "followers": "26 likes" },
+          { "platform": "X", "handle": "@MaryFealkoff", "followers": null },
+          { "platform": "LinkedIn", "handle": "Mary Fealkoff", "followers": null }
+        ]
+      }
+    },
+    {
+      "id": "cta-form",
+      "name": "CTA Form",
+      "status": "include",
+      "order": 18,
+      "content": {
+        "heading": "Let's Talk",
+        "body": "Whether you're ready to list, searching for your next home, or just want a straight read on the Austin market — Mary is a direct message away.",
+        "formFields": [
+          "Full Name",
+          "Phone Number",
+          "Email Address",
+          "Message"
+        ]
+      }
+    },
+    {
+      "id": "office-locations",
+      "name": "Office Locations",
+      "status": "example",
+      "order": 19,
+      "needsInput": true,
+      "content": {
+        "heading": "(Example Section) Our Offices",
+        "exampleNote": "This is an example of what this section could look like on your site. Only one confirmed office location exists. The real address (3303 Northland Dr. Ste. 100, Austin, TX 78731) should be used in the Footer and CTA Form.",
+        "locationCards": [
+          {
+            "city": "Austin — Central",
+            "address": "3303 Northland Drive, Suite 100, Austin, TX 78731",
+            "phone": "(512) 407-2424"
+          },
+          {
+            "city": "Austin — South",
+            "address": "2400 South Congress Avenue, Suite 200, Austin, TX 78704",
+            "phone": "(512) 555-0183"
+          },
+          {
+            "city": "Westlake",
+            "address": "3300 Bee Cave Road, Suite 110, Austin, TX 78746",
+            "phone": "(512) 555-0197"
+          }
+        ]
+      }
+    },
+    {
+      "id": "newsletter-cta",
+      "name": "Newsletter CTA",
+      "status": "include",
+      "order": 20,
+      "content": {
+        "heading": "Stay Ahead of the Austin Market",
+        "body": "Get curated market updates, new listing alerts, and neighborhood insights delivered directly to your inbox.",
+        "formFields": [
+          "First Name",
+          "Email Address"
+        ],
+        "checkboxLabels": [
+          "I'm interested in buying",
+          "I'm interested in selling",
+          "I'd like market reports only"
+        ]
+      }
+    },
+    {
+      "id": "footer",
+      "name": "Footer",
+      "status": "include",
+      "order": 21,
+      "needsInput": true,
+      "content": {
+        "logoText": "Mary Fealkoff",
+        "linkGroups": [
+          {
+            "groupName": "Listings",
+            "links": ["Active Listings", "Recently Sold", "Open Houses"]
+          },
+          {
+            "groupName": "About",
+            "links": ["About Mary", "Testimonials", "On TV"]
+          },
+          {
+            "groupName": "Communities",
+            "links": ["Travis Heights", "Westlake", "Tarrytown", "Clarksville", "All Communities"]
+          },
+          {
+            "groupName": "Services",
+            "links": ["Buy a Home", "Sell Your Home", "Request a Valuation", "Relocate to Austin"]
+          },
+          {
+            "groupName": "Connect",
+            "links": ["Contact Mary", "Newsletter", "Schedule a Consultation"]
+          }
+        ],
+        "contactInfo": {
+          "phone": "[NEEDS CLIENT INPUT: direct line]",
+          "email": "[NEEDS CLIENT INPUT: direct email]",
+          "address": "3303 Northland Drive, Suite 100, Austin, TX 78731"
+        },
+        "socialMediaLinks": [
+          { "platform": "Instagram", "handle": "@maryfealkoffatx" },
+          { "platform": "Facebook", "handle": "Mary Fealkoff ATX" },
+          { "platform": "X", "handle": "@MaryFealkoff" },
+          { "platform": "LinkedIn", "handle": "Mary Fealkoff" }
+        ],
+        "disclaimerText": "Mary Fealkoff is a licensed REALTOR® with Berkshire Hathaway HomeServices Texas Realty. All information is deemed reliable but not guaranteed. Equal Housing Opportunity. Texas Real Estate Commission Consumer Protection Notice. Texas Real Estate Commission Information About Brokerage Services (IABS). ©2025 BHH Affiliates, LLC. An independently owned and operated franchisee of BHH Affiliates, LLC.",
+        "associationLabels": [
+          "REALTOR®",
+          "Multiple Listing Service (MLS)",
+          "Equal Housing Opportunity",
+          "Berkshire Hathaway HomeServices Texas Realty"
+        ]
+      }
+    }
+  ]
+}

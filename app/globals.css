@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #d4af37;
+  --color-champagne: #f7e7ce;
+  --color-luxury-dark: #1a1a1a;
+  --color-luxury-black: #0a0a0a;
+  
+  --font-display: "Prata", serif;
+  --font-body: "Montserrat", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-luxury-dark font-body antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+.frosted-nav {
+  @apply bg-luxury-black/80 backdrop-blur-md border-b border-white/10;
+}
+
+.asymmetric-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2rem;
+}
+
+.listing-card:nth-child(odd) {
+  grid-column: span 7;
+}
+
+.listing-card:nth-child(even) {
+  grid-column: span 5;
+  margin-top: 4rem;
+}
+
+@media (max-width: 768px) {
+  .listing-card:nth-child(odd), .listing-card:nth-child(even) {
+    grid-column: span 12;
+    margin-top: 0;
+  }
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+  color: transparent;
+}
